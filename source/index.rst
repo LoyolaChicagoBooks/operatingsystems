@@ -10,6 +10,8 @@ Operating Systems
 
 .. only:: html
 
+   Book version |release|
+
    .. image:: https://github.com/LoyolaChicagoBooks/operatingsystems/actions/workflows/main.yml/badge.svg
       :target: https://github.com/LoyolaChicagoBooks/operatingsystems/actions/workflows/main.yml
       :alt: Build Status
