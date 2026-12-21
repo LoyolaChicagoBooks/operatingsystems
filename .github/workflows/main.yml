@@ -9,10 +9,14 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   html:
+    if: github.ref == 'refs/heads/master'
+    permissions:
+      contents: read
+      pages: read
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -34,18 +38,34 @@ jobs:
       - name: Install dependencies
         run: python3 -m pip install -r ./requirements.txt
 
-      - name: Generate HTML using Sphinx
-        run: |
-          make html
-          echo os.cs.luc.edu > build/html/CNAME
+      - uses: actions/configure-pages@v5
 
-      - name: Publish HTML to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@v4
+      - name: Generate HTML using Sphinx
+        run: make html
+
+      - uses: actions/upload-pages-artifact@v4
         with:
-          branch: gh-pages
-          folder: ./build/html
+          path: build/html
+
+  deploy:
+    needs: html
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
 
   pdf:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
