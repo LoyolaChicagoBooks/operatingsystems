@@ -43,9 +43,9 @@ master_doc = 'index'
 
 # General information about the project.
 project = u'Introduction to Operating Systems: Principles and Practice'
-authors = u'Loyola University Chicago Computer Science Department; Edited by George K. Thiruvathukal'
+authors = u'George K. Thiruvathukal'
 author = authors
-copyright = u'2026, Loyola University Chicago Computer Science Department'
+copyright = u'2026, George K. Thiruvathukal'
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
@@ -216,7 +216,7 @@ latex_elements = {
 
 # Grouping the document tree into LaTeX files. List of tuples
 # (source start file, target name, title, author, documentclass [howto/manual]).
-latex_author = u'Loyola University Chicago\\\\\nComputer Science Department'
+latex_author = author
 
 latex_documents = [
   ('index', 'OperatingSystems.tex', u'Operating Systems',
@@ -283,8 +283,8 @@ texinfo_documents = [
 # Bibliographic Dublin Core info.
 epub_title = u'Operating Systems'
 epub_author = authors
-epub_publisher = authors
-epub_copyright = u'2013-2020, ' + authors
+epub_publisher = u'Loyola University Chicago Computer Science Department'
+epub_copyright = u'2013-2020, ' + author
 
 # The language of the text. It defaults to the language option
 # or en if the language is not set.

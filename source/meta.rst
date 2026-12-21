@@ -1,14 +1,13 @@
 About the Book
 =====================
 
-This book grew out of an effort that began nearly fifteen years ago with
-George K. Thiruvathukal, the lead editor, students in his research
-laboratory, and faculty colleagues.
+This book grew out of an effort that I began nearly fifteen years ago,
+with contributions from students in my research laboratory and faculty
+colleagues.
 
-Dr. Thiruvathukal has been teaching operating systems and distributed
-systems since the early 1990s, when he taught Operating System Design and
-Implementation at the Illinois Institute of Technology while completing
-his PhD.
+I have been teaching operating systems and distributed systems since the
+early 1990s, when I taught Operating System Design and Implementation at
+the Illinois Institute of Technology while completing my PhD.
 
 The motivation for the book is practical. Many operating systems
 textbooks are encyclopedic. They cover a large number of topics, but they
@@ -193,4 +192,4 @@ Java Multicast Example
 Contact
 --------
 
-If you have any questions, please contact gkt@cs.luc.edu. George K. Thiruvathukal acts as the maintainer and lead author of this book.
+If you have any questions, please contact gkt@cs.luc.edu. I maintain this book.

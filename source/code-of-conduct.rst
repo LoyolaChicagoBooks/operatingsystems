@@ -23,6 +23,11 @@ hostile, or unprofessional communication will not be accepted.
 Contributing
 ------------
 
+We gratefully acknowledge every contribution to this free and open source
+book, from a small correction to a new example or chapter. Co-authorship
+is a separate matter and requires mutual agreement. Please feel free to
+reach out if you would like to discuss it.
+
 For most contributors, the best starting point is an issue. Please
 describe the problem or suggestion clearly, point to the relevant chapter
 or section when possible, and keep the issue focused on one topic.

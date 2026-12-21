@@ -1,15 +1,30 @@
-George K. Thiruvathukal is Professor of Computer Science at Loyola University Chicago and serves is the lead
-maintainer and editor-in-chief of the latest work.
+# Author
 
-Sarah Kaylor created many of the excellent examples and initial versions of these lecture notes.
+George K. Thiruvathukal is the author and maintainer of this book and
+Professor of Computer Science at Loyola University Chicago.
 
-Neil Klingensmith is an Assistant Professor of CS at Loyola University Chicago and has been helping to
-expand into new areas!
+## Additional Contributors
 
-Jack West is an undergraduate and graduate student at Loyola University Chicago who presently serves as a TA
-for the course and has been helping to make various improvements and contribute new examples.
+I would like to thank the following individuals for their technical
+contributions and suggestions for improving this book.
 
-We welcome contributions via pull requests and will give attribution to those who help us.
+- Neil Klingensmith
+- Konstantin Läufer
+- Sarah Kaylor
+- Jack West
+
+Sarah Kaylor created many of the examples and early versions of the lecture
+notes. Neil Klingensmith helped expand the book into new areas. Jack West
+contributed examples and improvements as a teaching assistant.
+
+## Contributing
+
+We welcome contributions via pull requests.
+
+We gratefully acknowledge every contribution to this free and open source
+book, from a small correction to a new example or chapter. Co-authorship
+is a separate matter and requires mutual agreement. Please feel free to
+reach out if you would like to discuss it.
 
 Please note that the focus is on operating systems *concepts* and advanced systems programming. We are not
 writing a text on operating systems implementation, although we do show some kernel examples from Linux and Minix
