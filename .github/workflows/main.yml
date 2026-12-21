@@ -3,7 +3,7 @@ name: GitHub Pages and Release PDF
 on:
   push:
     branches:
-      - master
+      - main
     tags:
       - 'v*'
   workflow_dispatch:
@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   html:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/main'
     permissions:
       contents: read
       pages: read
